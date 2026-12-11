@@ -66,7 +66,7 @@ document.querySelector('#trial-form')?.addEventListener('submit', (event) => {
 
 updatePurchaseLinks();
 
-const revealItems = document.querySelectorAll('.intro-content, .value-strip, .class-card, .day-card, .booking-callout, .trial-copy, .trial-form, .price-card, .location-copy, .map-frame, .faq-list');
+const revealItems = document.querySelectorAll('.intro-content, .value-strip, .class-card, .day-card, .booking-callout, .trial-copy, .trial-form, .price-card, .location-copy, .map-frame, .faq-list, .instagram-copy, .instagram-profile-card');
 document.body.classList.add('motion-ready');
 revealItems.forEach((item, index) => {
   item.classList.add('reveal');
